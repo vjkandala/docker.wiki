@@ -1,5 +1,6 @@
 
 https://www.youtube.com/watch?v=lcQfQRDAMpQ
+https://www.youtube.com/watch?v=h0NCZbHjIpY&t=13s--- 13 Min Difference between Image and Container
 
 Image - Package of Librabries and Binaries
 Container - Runtime instance of Image.
