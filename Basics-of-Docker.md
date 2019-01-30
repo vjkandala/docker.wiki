@@ -9,5 +9,6 @@ Docker Compose file - Composes multiple container - Watch above video
 Difference between Images and Container
 https://stackoverflow.com/questions/23735149/what-is-the-difference-between-a-docker-image-and-a-container
 
-
+What is Virtual Machine ? 
+https://www.youtube.com/watch?v=daDbY2iDmU0
 
