@@ -12,3 +12,6 @@ https://stackoverflow.com/questions/23735149/what-is-the-difference-between-a-do
 What is Virtual Machine ? 
 https://www.youtube.com/watch?v=daDbY2iDmU0
 
+Why we need virtual machine ? 
+https://www.quora.com/Why-do-I-need-a-virtual-machine
+
