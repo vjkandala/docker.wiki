@@ -25,3 +25,9 @@ Steps for Docker Image
 * Specify base Image
 * Run some commands to install the programs 
 * Specify the command to run the programs
+
+FROM alpine
+
+RUN apk add --update redis
+
+CMD ["redis-server"]
