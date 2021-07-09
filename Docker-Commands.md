@@ -3,3 +3,4 @@
 * Life cycle of containers : docker run = docker create(Make File System ready) + docker start(getting to run) 
 * docker ps --all - Displays all existed and running containers
 * docker start -a imageId - we can run which are existed
+* docker system prune - Remove all stopped/unused containers 
