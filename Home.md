@@ -18,3 +18,10 @@ Docker for Windows -
 
 Kernal 
 * Software Process which governs the access between software and Hardware
+
+Dockerfile -> Docker client -> Docker Server (Heavy lift operation)
+
+Steps for Docker Image
+* Specify base Image
+* Run some commands to install the programs 
+* Specify the command to run the programs
