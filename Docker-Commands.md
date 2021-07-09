@@ -4,3 +4,4 @@
 * docker ps --all - Displays all existed and running containers
 * docker start -a imageId - we can run which are existed
 * docker system prune - Remove all stopped/unused containers 
+* docker logs containerId - Retrieves logs 
