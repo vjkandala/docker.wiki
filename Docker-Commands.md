@@ -1,4 +1,5 @@
 * docker run imageName commands ex : docker run busybox ls - displays package structure, docker run hello-world ls -> displays error because there is no support command like ls to run in the container for hello-world image
 * docker ps -> display all running containers
 * Life cycle of containers : docker run = docker create(Make File System ready) + docker start(getting to run) 
-* 
+* docker ps --all - Displays all existed and running containers
+* docker start -a imageId - we can run which are existed
