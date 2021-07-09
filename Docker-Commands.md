@@ -1,1 +1,2 @@
 * docker run imageName commands ex : docker run busybox ls - displays package structure, docker run hello-world ls -> displays error because there is no support command like ls to run in the container for hello-world image
+* docker ps -> display all running containers
