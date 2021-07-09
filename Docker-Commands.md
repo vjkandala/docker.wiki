@@ -10,3 +10,4 @@
 * docker build . - Build the image from Dockerfile
 * docker build -t XYZ/redis:latest . - Build the image with XYZ/redis:latest
 * docker commit -c 'CMD ["redis-server"]' -> Manually we can add for the image
+* docker run -p 8080:8080 imageId -> Port Mapping from Local port 8080 to ContainerPort - 8080 
