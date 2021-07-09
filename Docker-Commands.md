@@ -9,3 +9,4 @@
 * docker exec -it containerId command - command goes inside the container ex : docker exec -it rediscontainerId redis-cli
 * docker build . - Build the image from Dockerfile
 * docker build -t XYZ/redis:latest . - Build the image with XYZ/redis:latest
+* docker commit -c 'CMD ["redis-server"]' -> Manually we can add for the image
