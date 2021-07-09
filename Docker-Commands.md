@@ -8,3 +8,4 @@
 * docker kill containerId(Dont get time to cleanup or save file) or docker stop containerId(get time to cleanup or save file) - to stop the running container
 * docker exec -it containerId command - command goes inside the container ex : docker exec -it rediscontainerId redis-cli
 * docker build . - Build the image from Dockerfile
+* docker build -t XYZ/redis:latest . - Build the image with XYZ/redis:latest
