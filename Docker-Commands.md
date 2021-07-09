@@ -6,3 +6,4 @@
 * docker system prune - Remove all stopped/unused containers 
 * docker logs containerId - Retrieves logs 
 * docker kill containerId(Dont get time to cleanup or save file) or docker stop containerId(get time to cleanup or save file) - to stop the running container
+* docker exec -it containerId command - command goes inside the container ex : docker exec -it rediscontainerId redis-cli
