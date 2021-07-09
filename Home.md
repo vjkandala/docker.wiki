@@ -15,3 +15,6 @@ Docker Ecosystem :
 
 Docker for Windows -
 * Docker Client - Nothing but CLI connects to Docker Server(Docker Daemon) - Docker server Tool responsible for creating images and running containers 
+
+Kernal 
+* Software Process which governs the access between software and Hardware
