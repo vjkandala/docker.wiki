@@ -12,3 +12,6 @@ Docker Ecosystem :
 
 * Image : Single File consists of Dependencies and configuration required to run program
 * Container : Instance of Image, runs a Programs
+
+Docker for Windows -
+* Docker Client - Nothing but CLI connects to Docker Server(Docker Daemon) - Docker server Tool responsible for creating images and running containers 
