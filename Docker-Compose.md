@@ -13,3 +13,6 @@ DOCKER COMPOSE
        `ports:`
         `- : "8080":"8080"`
 
+* docker-compose up - runs all the containers mentioned in the docker-compose.yml file
+* docker-compose up --build - build and run all the containers
+
