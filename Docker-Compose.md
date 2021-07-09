@@ -15,4 +15,6 @@ DOCKER COMPOSE
 
 * docker-compose up - runs all the containers mentioned in the docker-compose.yml file
 * docker-compose up --build - build and run all the containers
+* docker-compose up -d - runs in the background
+* docker-compose down - stop all the containers
 
