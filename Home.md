@@ -9,3 +9,6 @@ Docker Ecosystem :
 * Docker Images
 * Docker Hub
 * Docker Compose
+
+Image : Single File consists of Dependencies and configuration required to run program
+Container : Instance of Image, runs a Programs
